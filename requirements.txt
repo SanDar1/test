@@ -1,0 +1,6 @@
+base58==2.1.1
+solana==0.35.1
+solders==0.21.0
+web3==6.19.0
+eth-account==0.11.3
+spl-token==0.4.0
